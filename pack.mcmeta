@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 55,
+    "supported_formats": [30,999],
+      "min_format": 30,
+      "max_format": 999,
+      "description": "§l§9S§3H§bINI§3E§9R §6TOOLS                   §r§§§3§l By AndrewHG"
+    }
+  }
+}
